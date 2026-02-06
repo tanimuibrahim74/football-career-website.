@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<!-- Declares the document type as HTML5 -->
+<html lang="en">
+<!-- Opens the HTML document and sets the language to English -->
+
+<head>
+  <!-- Ensures correct character encoding -->
+  <meta charset="UTF-8">
+
+  <!-- Title shown in the browser tab -->
+  <title>Highlights</title>
+
+  <!-- Links this page to the external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- All visible content goes inside the body -->
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <!-- Website title / logo -->
+  <h1>Football Career</h1>
+
+  <!-- Navigation menu -->
+  <nav>
+    <!-- Links to other pages -->
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="career.html">Career</a>
+    <a class="active" href="highlights.html">Highlights</a>
+    <a href="gallery.html">Gallery</a>
+  </nav>
+</header>
+
+<!-- ================= HIGHLIGHTS SECTION ================= -->
+<section>
+<!-- Section wraps all content on this page -->
+
+  <!-- Section heading -->
+  <h2 class="section-title">My Highlights</h2>
+
+  <!-- Grid container for highlight videos -->
+  <div class="highlight-grid">
+
+    <!-- Highlight card 1 -->
+    <div class="highlight-card hover-zoom">
+      <!-- Video element with controls enabled -->
+      <video src="video/1.mp4" controls></video>
+      <!-- Video title -->
+      <h3>Match Highlight</h3>
+    </div>
+
+    <!-- Highlight card 2 -->
+    <div class="highlight-card hover-zoom">
+      <video src="video/2.mp4" controls></video>
+      <h3>Training Highlight</h3>
+    </div>
+
+  </div>
+  <!-- End of highlight grid -->
+
+  <!-- ================= PLAYER INSPIRATION ================= -->
+  <h2 class="section-title">Player Inspiration</h2>
+
+  <!-- Player inspiration card -->
+  <div class="player-card hover-zoom">
+
+    <!-- Player image -->
+    <!-- Fallback image is set in case API image fails -->
+    <img 
+      id="player-img" 
+      src="images/10.jpg" 
+      alt="Marcus Rashford"
+    >
+
+    <!-- Player information loaded from API -->
+    <div class="player-info">
+      <h3 id="player-name">Loading...</h3>
+      <span id="player-team">Loading...</span>
+      <p id="player-position"></p>
+    </div>
+
+  </div>
+
+  <!-- ================= MOTIVATION SECTION ================= -->
+  <h2 class="section-title">Motivation</h2>
+
+  <!-- Motivation quote container -->
+  <div class="motivation-box">
+    <!-- Decorative quote symbol -->
+    <div class="quote-mark">"</div>
+
+    <!-- Quote text loaded from API -->
+    <p id="quote-text">Loading...</p>
+
+    <!-- Quote author loaded from API -->
+    <span id="quote-author">Loading...</span>
+  </div>
+
+  <!-- Link to external JavaScript file -->
+  <!-- JavaScript handles APIs and dynamic content -->
+  <script src="script.js"></script>
+
+</section>
+<!-- End of highlights section -->
+
+</body>
+</html>

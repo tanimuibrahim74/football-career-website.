@@ -1,0 +1,316 @@
+/* ================= GLOBAL STYLES ================= */
+
+/* Styles applied to the entire page */
+body {
+  /* Removes default browser margin */
+  margin: 0;
+
+  /* Sets default font for the website */
+  font-family: Arial, sans-serif;
+
+  /* Sets default text color */
+  color: white;
+
+  /* Background gradient for the whole site */
+  background: radial-gradient(circle at top, #0f172a, #000);
+}
+
+/* Applies box-sizing to all elements */
+* {
+  /* Makes width and height include padding and border */
+  box-sizing: border-box;
+}
+
+/* ================= NAVBAR ================= */
+
+/* Navbar container */
+.navbar {
+  /* Displays items horizontally */
+  display: flex;
+
+  /* Pushes logo left and links right */
+  justify-content: space-between;
+
+  /* Adds space inside navbar */
+  padding: 20px 60px;
+}
+
+/* Navbar links */
+.navbar nav a {
+  /* Text color */
+  color: white;
+
+  /* Space between links */
+  margin-left: 25px;
+
+  /* Removes underline */
+  text-decoration: none;
+}
+
+/* Active page link */
+.navbar nav a.active {
+  /* Highlights current page */
+  color: #00ffb3;
+}
+
+/* ================= SECTIONS ================= */
+
+/* General section spacing */
+section {
+  /* Padding inside all sections */
+  padding: 60px 80px;
+}
+
+/* Section headings */
+.section-title {
+  /* Larger font for titles */
+  font-size: 36px;
+}
+
+/* Subtitle text */
+.subtitle {
+  /* Softer gray color */
+  color: #9ca3af;
+}
+
+/* ================= HERO SECTION ================= */
+
+/* Hero section alignment */
+.hero {
+  /* Centers text horizontally */
+  text-align: center;
+}
+
+/* Container for hero image */
+.hero-box {
+  /* Width relative to screen */
+  width: 80%;
+
+  /* Keeps video/image ratio */
+  aspect-ratio: 16 / 9;
+
+  /* Centers container */
+  margin: auto;
+
+  /* Rounded corners */
+  border-radius: 25px;
+
+  /* Hides overflow outside border */
+  overflow: hidden;
+}
+
+/* Hero image styling */
+.hero-box img {
+  width: 100%;
+  height: 100%;
+
+  /* Fits image without cropping */
+  object-fit: contain;
+}
+
+/* ================= ABOUT PAGE ================= */
+
+/* Container for image + info */
+.about-container {
+  /* Side-by-side layout */
+  display: flex;
+
+  /* Space between columns */
+  gap: 40px;
+}
+
+/* About page image container */
+.about-image {
+  /* Takes 45% of width */
+  width: 45%;
+
+  /* Keeps portrait ratio */
+  aspect-ratio: 3 / 4;
+
+  /* Rounded edges */
+  border-radius: 25px;
+
+  /* Hides overflow */
+  overflow: hidden;
+}
+
+/* About image */
+.about-image img {
+  width: 100%;
+  height: 100%;
+
+  /* Shows full image without cropping */
+  object-fit: contain;
+}
+
+/* ================= PERSONAL DETAILS LIST ================= */
+
+/* List styling */
+.details-list {
+  margin-top: 15px;
+  padding-left: 20px;
+  color: #d1d5db;
+}
+
+/* List items */
+.details-list li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+/* Highlight labels */
+.details-list strong {
+  color: #ffffff;
+}
+
+/* ================= CAREER PAGE ================= */
+
+/* Timeline card layout */
+.timeline-card {
+  display: flex;
+  justify-content: space-between;
+
+  /* Gradient background */
+  background: linear-gradient(135deg, #1e293b, #020617);
+
+  padding: 30px;
+  border-radius: 25px;
+  margin-bottom: 30px;
+}
+
+/* Career bullet list */
+.timeline-list {
+  margin-top: 15px;
+  padding-left: 20px;
+  color: #d1d5db;
+}
+
+/* Career list items */
+.timeline-list li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+/* ================= HIGHLIGHTS PAGE ================= */
+
+/* Grid layout for videos */
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+/* Video styling */
+.highlight-card video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+
+  /* Prevents cropping */
+  object-fit: contain;
+
+  border-radius: 20px;
+  background: black;
+}
+
+/* ================= PLAYER CARD ================= */
+
+/* Player inspiration card */
+.player-card {
+  display: flex;
+  gap: 30px;
+
+  background: linear-gradient(135deg, #1e293b, #020617);
+
+  padding: 30px;
+  border-radius: 25px;
+}
+
+/* Player image */
+.player-card img {
+  width: 220px;
+  height: 220px;
+
+  /* Square image */
+  aspect-ratio: 1 / 1;
+
+  border-radius: 20px;
+
+  /* Prevents image distortion */
+  object-fit: cover;
+
+  background: #020617;
+}
+
+/* ================= GALLERY PAGE ================= */
+
+/* Grid layout for gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* Gallery image container */
+.gallery-card {
+  aspect-ratio: 1 / 1;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* Gallery images */
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ================= MOTIVATION SECTION ================= */
+
+/* Quote container */
+.motivation-box {
+  background: linear-gradient(135deg, #064e3b, #020617);
+
+  padding: 60px;
+  border-radius: 25px;
+  text-align: center;
+}
+
+/* Quote mark styling */
+.quote-mark {
+  font-size: 60px;
+  color: #00ffb3;
+}
+
+/* ================= HOVER EFFECT ================= */
+
+/* Smooth hover animation */
+.hover-zoom {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Hover effect */
+.hover-zoom:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* Styles for smaller screens */
+@media (max-width: 900px) {
+
+  /* Stack About section vertically */
+  .about-container {
+    flex-direction: column;
+  }
+
+  /* One video per row */
+  .highlight-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Two images per row */
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
